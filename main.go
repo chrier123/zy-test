@@ -14,7 +14,7 @@ func LogTestDemo(str string) {
 		for j := 0; j < 10; j++ {
 			b.WriteString(arr[randInt])
 		}
-		fmt.Printf("%s %d\n", b.String(), i)
+		fmt.Printf("%s %s\n", b.String(), string(str[i]))
 	}
 	return
 }
